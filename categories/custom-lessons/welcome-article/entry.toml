@@ -1,0 +1,16 @@
+# An ARTICLE lesson: kind = "article" with no url. The README.md in this
+# folder IS the lesson body, rendered in-app — perfect for internal runbooks
+# and team docs that shouldn't live on a public website.
+name = "Welcome to Custom Content"
+summary = "An in-app article lesson: no external link, the README in this folder is the lesson body."
+order = 1
+
+[lesson]
+kind = "article"
+duration = "3 min"
+level = "beginner"
+brand = "cosmonic"
+
+[meta]
+tags = ["example", "article", "custom-content"]
+publisher = "cosmonic-labs"

@@ -1,0 +1,33 @@
+# A GUIDED lesson: kind = "guided" plus a [lesson.guided] table. Instead of
+# linking out, the lesson's primary action drives a Desktop view (deep_link),
+# optionally pointing at a Launchpad entry, and can auto-complete when a
+# Desktop event fires (completion).
+name = "Launch Your First Workload"
+summary = "A guided lesson that drives Desktop: deep-links into Launchpad and auto-completes when a workload reaches Running."
+order = 3
+
+[lesson]
+kind = "guided"
+duration = "5 min"
+level = "beginner"
+brand = "cosmonic"
+
+[lesson.guided]
+# Where the primary action takes the user:
+#   launchpad | workloads | inspect | builder | logs | secrets | registry | settings
+deep_link = "launchpad"
+# Optional: the Launchpad entry to open there ("<category>/<entry-id>", full
+# folder chain for nested entries). This points at the built-in first-flight
+# entry; point it at your own entries when you ship both hubs.
+launchpad_entry = "getting-started/first-flight"
+# Optional: the Desktop event that auto-completes this step:
+#   workload-running | inspect-opened | workload-applied | agent-connected | manual
+completion = "workload-running"
+
+[meta]
+tags = ["example", "guided", "deep-link", "custom-content"]
+publisher = "cosmonic-labs"
+# Capability tokens this lesson needs from the app. A build that lacks any of
+# them soft-locks the lesson (README still readable) instead of showing an
+# action that can't work.
+requires = ["deep_link:launchpad", "completion:workload-running"]

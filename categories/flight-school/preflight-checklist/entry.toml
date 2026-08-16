@@ -1,0 +1,14 @@
+# A lesson sitting DIRECTLY in the category, beside the ground-school/ section.
+name = "Preflight Checklist"
+summary = "An article lesson at the category's top level, sitting beside the nested Ground School section."
+order = 1
+
+[lesson]
+kind = "article"
+duration = "2 min"
+level = "beginner"
+brand = "cosmonic"
+
+[meta]
+tags = ["example", "sections", "custom-content"]
+publisher = "cosmonic-labs"

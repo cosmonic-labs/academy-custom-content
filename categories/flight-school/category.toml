@@ -1,0 +1,6 @@
+# Demonstrates FOLDERS and SECTIONS on the Academy side: a lesson at the
+# category's top level plus a ground-school/ subcategory rendered as a titled
+# section.
+name = "Flight School"
+description = "A sectioned category: a top-level lesson beside a nested Ground School section"
+order = 11

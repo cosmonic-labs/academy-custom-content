@@ -1,0 +1,25 @@
+# The root manifest of an Academy content source. Same format as Launchpad;
+# the difference is entries carry a [lesson] instead of a [workload].
+schema_version = 1
+
+[catalog]
+id = "academy"
+name = "Academy Custom Content Examples"
+description = "The documented example source for Cosmonaut Academy custom content. Every lesson demonstrates one supported feature."
+
+# Cross-category entry refs for the featured rail (built-in refs first, yours
+# appended; yours alone under Override default content).
+featured = ["custom-lessons/welcome-article"]
+
+# A GOLDEN PATH: an ordered "Start here" sequence across your lessons. The
+# array position IS the step order; the Academy screen renders prev/next
+# navigation and progress along it.
+[[paths]]
+id = "custom-content-orientation"
+name = "Custom-content orientation"
+summary = "Three steps through this example source: read, follow a link, then drive Desktop itself."
+steps = [
+  "custom-lessons/welcome-article",
+  "custom-lessons/external-lesson",
+  "custom-lessons/guided-launch",
+]

@@ -1,0 +1,15 @@
+# A lesson INSIDE a subcategory. Its catalog path is the full folder chain:
+# flight-school/ground-school/sections-explained.
+name = "How Sections Work"
+summary = "A lesson nested inside the Ground School section, proving Academy categories nest just like Launchpad's."
+order = 1
+
+[lesson]
+kind = "article"
+duration = "2 min"
+level = "beginner"
+brand = "cosmonic"
+
+[meta]
+tags = ["example", "sections", "nesting", "custom-content"]
+publisher = "cosmonic-labs"

@@ -1,0 +1,5 @@
+# A SUBCATEGORY: its own category.toml inside a category folder makes this a
+# titled section within Flight School. Nesting may go up to 4 levels deep.
+name = "Ground School"
+description = "A nested section (subcategory) inside Flight School"
+order = 1

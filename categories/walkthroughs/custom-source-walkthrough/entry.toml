@@ -1,0 +1,15 @@
+# This lesson rides the "walkthroughs" category id into the BUILT-IN
+# Walkthroughs category, appearing beside Cosmonic's own lessons.
+name = "Ship a Custom Academy Source"
+summary = "Filed into the built-in Walkthroughs category by reusing its id; walks through publishing your own source."
+order = 90
+
+[lesson]
+kind = "article"
+duration = "5 min"
+level = "intermediate"
+brand = "cosmonic"
+
+[meta]
+tags = ["example", "merge", "publishing", "custom-content"]
+publisher = "cosmonic-labs"

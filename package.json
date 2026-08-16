@@ -1,0 +1,17 @@
+{
+  "name": "academy-custom-content",
+  "private": true,
+  "type": "module",
+  "description": "Documented example custom-content source for Cosmonaut Academy in Cosmonic Desktop",
+  "license": "Apache-2.0",
+  "scripts": {
+    "icons": "node scripts/gen-icons.mjs",
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build-index.mjs",
+    "all": "node scripts/gen-icons.mjs && node scripts/validate.mjs && node scripts/build-index.mjs"
+  },
+  "dependencies": {
+    "smol-toml": "^1.3.1",
+    "yaml": "^2.6.1"
+  }
+}

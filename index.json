@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "catalog": {
+    "id": "academy",
+    "name": "Academy Custom Content Examples",
+    "description": "The documented example source for Cosmonaut Academy custom content. Every lesson demonstrates one supported feature.",
+    "featured": [
+      "custom-lessons/welcome-article"
+    ],
+    "paths": [
+      {
+        "id": "custom-content-orientation",
+        "name": "Custom-content orientation",
+        "summary": "Three steps through this example source: read, follow a link, then drive Desktop itself.",
+        "steps": [
+          "custom-lessons/welcome-article",
+          "custom-lessons/external-lesson",
+          "custom-lessons/guided-launch"
+        ]
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "walkthroughs",
+      "name": "Walkthroughs",
+      "description": "Lessons appended into the built-in Walkthroughs category (or standing alone when the override is on)",
+      "order": 1,
+      "icon": null,
+      "entries": [
+        {
+          "id": "custom-source-walkthrough",
+          "path": "categories/walkthroughs/custom-source-walkthrough",
+          "name": "Ship a Custom Academy Source",
+          "language": null,
+          "summary": "Filed into the built-in Walkthroughs category by reusing its id; walks through publishing your own source.",
+          "icon": "categories/walkthroughs/custom-source-walkthrough/icon.svg",
+          "links": {},
+          "lesson": {
+            "kind": "article",
+            "duration": "5 min",
+            "level": "intermediate",
+            "brand": "cosmonic"
+          },
+          "capabilities": [],
+          "tags": [
+            "example",
+            "merge",
+            "publishing",
+            "custom-content"
+          ],
+          "publisher": "cosmonic-labs",
+          "license": null,
+          "order": 90,
+          "hasDetail": true
+        }
+      ],
+      "subcategories": []
+    },
+    {
+      "id": "custom-lessons",
+      "name": "Custom Lessons",
+      "description": "One lesson per kind: an in-app article, an external link, and a guided lesson that drives Desktop",
+      "order": 10,
+      "icon": null,
+      "entries": [
+        {
+          "id": "welcome-article",
+          "path": "categories/custom-lessons/welcome-article",
+          "name": "Welcome to Custom Content",
+          "language": null,
+          "summary": "An in-app article lesson: no external link, the README in this folder is the lesson body.",
+          "icon": "categories/custom-lessons/welcome-article/icon.svg",
+          "links": {},
+          "lesson": {
+            "kind": "article",
+            "duration": "3 min",
+            "level": "beginner",
+            "brand": "cosmonic"
+          },
+          "capabilities": [],
+          "tags": [
+            "example",
+            "article",
+            "custom-content"
+          ],
+          "publisher": "cosmonic-labs",
+          "license": null,
+          "order": 1,
+          "hasDetail": true
+        },
+        {
+          "id": "external-lesson",
+          "path": "categories/custom-lessons/external-lesson",
+          "name": "The Component Model, Explained",
+          "language": null,
+          "summary": "A classic external lesson: an https link out to the Component Model book, with duration, level, and brand.",
+          "icon": "categories/custom-lessons/external-lesson/icon.svg",
+          "links": {},
+          "lesson": {
+            "kind": "external",
+            "url": "https://component-model.bytecodealliance.org/",
+            "duration": "20 min",
+            "level": "intermediate"
+          },
+          "capabilities": [],
+          "tags": [
+            "example",
+            "external",
+            "component-model",
+            "custom-content"
+          ],
+          "publisher": "cosmonic-labs",
+          "license": null,
+          "order": 2,
+          "hasDetail": true
+        },
+        {
+          "id": "guided-launch",
+          "path": "categories/custom-lessons/guided-launch",
+          "name": "Launch Your First Workload",
+          "language": null,
+          "summary": "A guided lesson that drives Desktop: deep-links into Launchpad and auto-completes when a workload reaches Running.",
+          "icon": "categories/custom-lessons/guided-launch/icon.svg",
+          "links": {},
+          "lesson": {
+            "kind": "guided",
+            "duration": "5 min",
+            "level": "beginner",
+            "brand": "cosmonic",
+            "guided": {
+              "deepLink": "launchpad",
+              "launchpadEntry": "getting-started/first-flight",
+              "completion": "workload-running"
+            }
+          },
+          "capabilities": [],
+          "tags": [
+            "example",
+            "guided",
+            "deep-link",
+            "custom-content"
+          ],
+          "publisher": "cosmonic-labs",
+          "license": null,
+          "requires": [
+            "deep_link:launchpad",
+            "completion:workload-running"
+          ],
+          "order": 3,
+          "hasDetail": true
+        }
+      ],
+      "subcategories": []
+    },
+    {
+      "id": "flight-school",
+      "name": "Flight School",
+      "description": "A sectioned category: a top-level lesson beside a nested Ground School section",
+      "order": 11,
+      "icon": null,
+      "entries": [
+        {
+          "id": "preflight-checklist",
+          "path": "categories/flight-school/preflight-checklist",
+          "name": "Preflight Checklist",
+          "language": null,
+          "summary": "An article lesson at the category's top level, sitting beside the nested Ground School section.",
+          "icon": "categories/flight-school/preflight-checklist/icon.svg",
+          "links": {},
+          "lesson": {
+            "kind": "article",
+            "duration": "2 min",
+            "level": "beginner",
+            "brand": "cosmonic"
+          },
+          "capabilities": [],
+          "tags": [
+            "example",
+            "sections",
+            "custom-content"
+          ],
+          "publisher": "cosmonic-labs",
+          "license": null,
+          "order": 1,
+          "hasDetail": true
+        }
+      ],
+      "subcategories": [
+        {
+          "id": "ground-school",
+          "name": "Ground School",
+          "description": "A nested section (subcategory) inside Flight School",
+          "order": 1,
+          "icon": null,
+          "entries": [
+            {
+              "id": "sections-explained",
+              "path": "categories/flight-school/ground-school/sections-explained",
+              "name": "How Sections Work",
+              "language": null,
+              "summary": "A lesson nested inside the Ground School section, proving Academy categories nest just like Launchpad's.",
+              "icon": "categories/flight-school/ground-school/sections-explained/icon.svg",
+              "links": {},
+              "lesson": {
+                "kind": "article",
+                "duration": "2 min",
+                "level": "beginner",
+                "brand": "cosmonic"
+              },
+              "capabilities": [],
+              "tags": [
+                "example",
+                "sections",
+                "nesting",
+                "custom-content"
+              ],
+              "publisher": "cosmonic-labs",
+              "license": null,
+              "order": 1,
+              "hasDetail": true
+            }
+          ],
+          "subcategories": []
+        }
+      ]
+    }
+  ],
+  "builtAt": "2026-08-16T20:08:27.647Z",
+  "sourceCommit": null
+}

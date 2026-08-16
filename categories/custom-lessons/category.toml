@@ -1,0 +1,6 @@
+# A category is a FOLDER: categories/<category-id>/ + this file.
+name = "Custom Lessons"
+description = "One lesson per kind: an in-app article, an external link, and a guided lesson that drives Desktop"
+# Built-in Academy categories use 1-7; 10 lands this section after them when
+# merged with the built-in catalog.
+order = 10

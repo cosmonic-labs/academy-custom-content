@@ -1,0 +1,17 @@
+# The classic EXTERNAL lesson: an https link with duration/level/brand. This
+# is the default kind — `kind = "external"` spelled out here for the demo.
+name = "The Component Model, Explained"
+summary = "A classic external lesson: an https link out to the Component Model book, with duration, level, and brand."
+order = 2
+
+[lesson]
+kind = "external"
+url = "https://component-model.bytecodealliance.org/"
+duration = "20 min"
+level = "intermediate"
+# brand drives the accent color: "wasmcloud" (Green Aqua) | "cosmonic"
+# (Slate Purple); omit for ecosystem-neutral material like this book.
+
+[meta]
+tags = ["example", "external", "component-model", "custom-content"]
+publisher = "cosmonic-labs"

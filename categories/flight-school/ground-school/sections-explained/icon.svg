@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="How Sections Work">
+<defs><linearGradient id="g-sections-explained" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2C2658"/><stop offset="1" stop-color="#685BC7"/></linearGradient></defs>
+<rect x="2" y="2" width="92" height="92" rx="22" fill="url(#g-sections-explained)"/>
+<rect x="2" y="2" width="92" height="92" rx="22" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+<path d="M32 30h13a5 5 0 0 1 5 5v31a7 7 0 0 0-5-2H32V30zm32 0H51a5 5 0 0 0-5 5v31a7 7 0 0 1 5-2h13V30z" fill="#FFFFFF"/>
+</svg>

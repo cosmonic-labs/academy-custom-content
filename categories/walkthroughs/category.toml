@@ -1,0 +1,7 @@
+# MERGE DEMO: "walkthroughs" (the folder name) matches the BUILT-IN Academy
+# catalog's Walkthroughs category id, so the lesson below is appended into
+# that category, badged with this source's name. The built-in metadata wins
+# while visible; this file's takes over under Override default content.
+name = "Walkthroughs"
+description = "Lessons appended into the built-in Walkthroughs category (or standing alone when the override is on)"
+order = 1
